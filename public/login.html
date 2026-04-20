@@ -1,0 +1,209 @@
+!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Sign-in</title>
+	<style>
+		body {
+			background: #000000;
+		}
+
+		main {
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			font-family: 'Montserrat', sans-serif;
+			height: 100vh;
+		}
+
+		.singin {
+			margin-top: 50px;
+		}
+
+		.signin h1 {
+			margin: 0;
+			color: grey;
+		}
+
+		.signin .content h1,
+		p {
+			font-weight: 700;
+			margin: 0;
+			color: #000;
+		}
+
+		.signin p {
+			font-size: 14px;
+			font-weight: 100;
+			line-height: 20px;
+			letter-spacing: 0.5px;
+			margin: 20px 0 30px;
+		}
+
+		.signin span {
+			font-size: 12px;
+		}
+
+		.signin a {
+			color: #333;
+			font-size: 14px;
+			text-decoration: none;
+			margin: 15px 0;
+		}
+
+		.signin button {
+			border-radius: 20px;
+			border: 1px solid #200364;
+			background-color: #0e005b;
+			color: #000;
+			font-size: 12px;
+			font-weight: bold;
+			padding: 12px 45px;
+			letter-spacing: 1px;
+			text-transform: uppercase;
+			transition: transform 80ms ease-in;
+		}
+
+		.signin button:hover {
+			background-color: #f4f3f6;
+			border: 1px solid #f0eff6;
+			color: #000;
+			transition: ease-in-out 0.3s;
+		}
+
+		.signin button:active {
+			transform: scale(0.95);
+		}
+
+		.signin form {
+			background: #211f1f;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			flex-direction: column;
+			padding: 0 100px;
+			height: 100%;
+			text-align: center;
+		}
+
+		.signin input {
+			background-color: #00000054;
+			border-bottom: solid 1px grey;
+			border-radius: 6px;
+			padding: 12px 15px;
+			margin: 8px 0;
+			width: 100%;
+		}
+
+		.signin .box {
+			background: #211f1f;
+			border-radius: 10px;
+			box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25),
+				0 10px 10px rgba(0, 0, 0, 0.22);
+			position: relative;
+			overflow: hidden;
+			width: 768px;
+			max-width: 100%;
+			min-height: 480px;
+		}
+
+		.signin .form-container {
+			background: #211f1f;
+			position: absolute;
+			justify-content: center;
+			top: 0;
+			height: 100%;
+			transition: all 0.6s ease-in-out;
+		}
+
+		.signin .content-container {
+			position: absolute;
+			top: 0;
+			left: 50%;
+			width: 50%;
+			height: 100%;
+			overflow: hidden;
+			transition: transform 0.6s ease-in-out;
+			z-index: 100;
+		}
+
+		.signin .content {
+			background: #58bad2;
+			text-align: center;
+			padding-top: 150px;
+			background-repeat: no-repeat;
+			background-size: cover;
+			background-position: 0 0;
+			color: #FFFFFF;
+			position: relative;
+			height: 100%;
+			width: 100%;
+			transition: transform 0.6s ease-in-out;
+		}
+
+		.signin .content .btn {
+			border-radius: 20px;
+			border: 1px solid #000;
+			background-color: #000;
+			color: #FFFFFF;
+			font-size: 12px;
+			font-weight: bold;
+			padding: 12px 45px;
+			letter-spacing: 1px;
+			text-transform: uppercase;
+			transition: transform 80ms ease-in;
+		}
+
+		.signin .content .btn:hover {
+			background-color: #000;
+			color: #507e07;
+			border: 1px solid #000;
+			transition: ease-in-out 0.3s;
+		}
+
+		input {
+			color: white;
+		}
+	</style>
+</head>
+
+<body>
+
+
+	<main id="main">
+
+		<section id="signin" class="signin">
+			<div class="container">
+
+				<div id="box" class="box">
+					<div class="form-container">
+						<form action="/Loginvalidation" method="post">
+							<h1>Log in</h1>
+							<input type="email" name="email" placeholder="Email">
+							<input type="password" name="pass" placeholder="Password">
+							<!-- <a href="#">Forgot your password?</a> -->
+				
+							<button type="submit" id="login-btn">Login</button>
+						</form>
+					</div>
+					<div class="content-container">
+						<div class="content">
+							<h1>Glad Your're Back!</h1>
+							<p>If not an existing user please REGISTER NOW!!!</p>
+
+							<a class="btn" href="Registration.html">Register</a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			</div>
+		</section>
+
+	</main>
+
+</body>
+
+</html>
